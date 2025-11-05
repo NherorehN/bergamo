@@ -1,0 +1,25 @@
+{
+    "name": "John Martinez",
+    "age": 30,
+    "address": {
+        "street": "Teresa Hill",
+        "city": "New Tracy",
+        "state": "Nebraska",
+        "zip": "45332"
+    },
+    "contact": {
+        "phone": "787-360-2371x744",
+        "servicePhone": "800368831"
+    },
+    "birthday": "1995-22-01",
+    "ip": "157.47.94.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk begin wrong wind. Above interest month me thousand. Break think baby well manager city admit.\nTend full customer.",
+        "bio": "Board civil anything despite serve community. Hotel mind light yes particularly next. Under speak produce join."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
