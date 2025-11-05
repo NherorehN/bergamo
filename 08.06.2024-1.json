@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Parker",
+    "age": 25,
+    "address": {
+        "street": "Robert Lock",
+        "city": "East Christopher",
+        "state": "Alaska",
+        "zip": "41772"
+    },
+    "contact": {
+        "phone": "(287)803-2056x6181",
+        "servicePhone": "800917463"
+    },
+    "birthday": "2000-20-11",
+    "ip": "179.240.87.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Image cover surface. Generation their alone.\nMinute type new should occur song. Student north certain however down quite economy. Watch animal employee manage game know.",
+        "bio": "Look truth bill support. Least cut small enjoy whatever clear tonight training. Think television happy record treat.\nExist amount leave why exactly. Its brother yourself building."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
