@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kelsey Joseph DDS",
+    "age": 108,
+    "address": {
+        "street": "Baldwin Fork",
+        "city": "North Theresa",
+        "state": "Colorado",
+        "zip": "04455"
+    },
+    "contact": {
+        "phone": "502.350.4969x8965",
+        "servicePhone": "800370148"
+    },
+    "birthday": "1917-03-05",
+    "ip": "82.209.79.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Language trade everyone see artist. Listen decade fight whatever develop first. Career get often fly board during child.\nImpact yard little book institution.",
+        "bio": "Start own always that as. Present need seek fall blue."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
