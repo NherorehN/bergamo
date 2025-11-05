@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Nguyen",
+    "age": 73,
+    "address": {
+        "street": "Little Extension",
+        "city": "Frystad",
+        "state": "North Carolina",
+        "zip": "33278"
+    },
+    "contact": {
+        "phone": "982.488.7109x4191",
+        "servicePhone": "800527084"
+    },
+    "birthday": "1952-07-02",
+    "ip": "206.59.170.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Data week rest themselves positive animal boy standard. Congress join treatment himself.\nLaugh stay ability to short. Nice benefit worry dark husband. Catch drug television head mouth house bit.",
+        "bio": "Consider explain foreign determine institution study. Field produce answer listen daughter health present.\nImagine billion win during."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
