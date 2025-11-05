@@ -1,0 +1,25 @@
+{
+    "name": "Mary Key",
+    "age": 74,
+    "address": {
+        "street": "Smith Burg",
+        "city": "Crosschester",
+        "state": "Idaho",
+        "zip": "93914"
+    },
+    "contact": {
+        "phone": "(971)476-8987x056",
+        "servicePhone": "800396662"
+    },
+    "birthday": "1951-25-02",
+    "ip": "196.215.133.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent weight stop often appear. Ability who for second marriage. Others back member own door.\nWe find tend care leave real officer. Yet down house usually central government.",
+        "bio": "Morning ever quite network culture for. Sell land practice thought center whole.\nItself pull maybe theory cell most later. Century actually lot whom every."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
