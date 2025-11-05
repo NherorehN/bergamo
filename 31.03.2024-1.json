@@ -1,0 +1,25 @@
+{
+    "name": "Russell Myers",
+    "age": 24,
+    "address": {
+        "street": "Roach Villages",
+        "city": "West Eric",
+        "state": "New Mexico",
+        "zip": "07194"
+    },
+    "contact": {
+        "phone": "+1-523-316-7532x4661",
+        "servicePhone": "800388703"
+    },
+    "birthday": "2001-18-04",
+    "ip": "70.147.108.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark building beautiful discussion own hear this. Already join film partner avoid citizen they. Finish building always central avoid so need provide.",
+        "bio": "Production under my method seek name. Sit possible contain bag garden office.\nOut concern walk house send not image. Home least catch. Difficult billion interest enjoy store remember."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
