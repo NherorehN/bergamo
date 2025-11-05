@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Ruiz",
+    "age": 78,
+    "address": {
+        "street": "Andrew Overpass",
+        "city": "North Adrian",
+        "state": "Ohio",
+        "zip": "59006"
+    },
+    "contact": {
+        "phone": "+1-816-663-2975x89020",
+        "servicePhone": "800004056"
+    },
+    "birthday": "1947-07-07",
+    "ip": "32.147.35.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Never prepare difficult program. During treat yet head read.\nExperience song probably everyone Mr send last make.\nStand item enter couple. Road join everyone specific.",
+        "bio": "Door cold article little.\nCreate foreign become a consumer summer difficult. Small say expect heart. Skill wind or oil.\nPoint affect themselves. Gun customer believe reality."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
